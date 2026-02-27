@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;750;800&display=swap');
+
+:root {
+  --netflix-red: #e50914;
+  --netflix-black: #111;
+  --netflix-dark-gray: #181818;
+  --netflix-text: #fff;
+  --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+body {
+  background-color: var(--netflix-black);
+  color: var(--netflix-text);
+  font-family: 'Inter', sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom Scrollbar - Netflix Style (Dark & Minimal) */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--netflix-black);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #333;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #444;
+}
+
+.app {
+  min-height: 100vh;
+  position: relative;
+}
+
+h1,
+h2,
+h3 {
+  font-weight: 750;
+}
+
+/* Rows Container Spacing */
+.rows-container {
+  padding: 0 0 50px 0;
+  z-index: 2;
+}
+
+/* Smooth Scrolling for Rows */
+.row-container {
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+}
+
+.row-container::-webkit-scrollbar {
+  display: none;
+}

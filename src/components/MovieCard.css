@@ -1,0 +1,45 @@
+.movie-card-portrait {
+    min-width: 180px;
+    height: 270px;
+    border-radius: 8px;
+    overflow: hidden;
+    position: relative;
+    cursor: pointer;
+    transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    background-color: #1a1a1a;
+}
+
+.movie-card-portrait:hover {
+    transform: scale(1.05);
+}
+
+.poster-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.poster-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 40%;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.9), transparent);
+    display: flex;
+    align-items: flex-end;
+    padding: 15px;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.movie-card-portrait:hover .poster-overlay {
+    opacity: 1;
+}
+
+.poster-title {
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    margin: 0;
+}
